@@ -5,6 +5,11 @@ COPY app.py .
 
 # Stage 2: Hardened runtime
 FROM python:3.12-slim
+
+# Patch OS-level CVEs reported by Trivy
+RUN apt-get update \
+    && DEBIAN_FRONTEND=noninteractive apt-get upgrade -y --no-install-recommends \
+    && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
 
 # Create non-root user (UID 10001)
