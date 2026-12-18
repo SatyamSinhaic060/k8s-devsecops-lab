@@ -189,3 +189,11 @@ This lab runs locally with zero AWS dependency, but maps cleanly to production c
 | Local Docker image (`IfNotPresent`) | Amazon ECR with pinned `sha256` digests (`imagePullPolicy: Always`) |
 | Local `terraform.tfstate` | Encrypted S3 backend with state locking |
 | Inline Helm admin password | AWS Secrets Manager / Kubernetes `Secret` via Terraform sensitive variable |
+
+<img width="1915" height="786" alt="Screenshot 2026-12-18 154513" src="https://github.com/user-attachments/assets/c2f9a3f0-6160-4bed-9fb1-69fcab3b3291" />
+<img width="1917" height="782" alt="Screenshot 2026-12-18 155149" src="https://github.com/user-attachments/assets/42bbe924-05fe-47ff-9212-2f06a5d23c6f" />
+<img width="1915" height="797" alt="Screenshot 2026-12-18 155206" src="https://github.com/user-attachments/assets/a5611774-eaff-4104-8046-994c17181f0f" />
+<img width="1917" height="887" alt="Screenshot 2026-12-18 160443" src="https://github.com/user-attachments/assets/f890dc11-998a-4aba-857f-9aa63c932c26" />
+<img width="1917" height="975" alt="Screenshot 2026-12-18 160523" src="https://github.com/user-attachments/assets/bdd7c806-5e97-4d31-8391-6e7156d6a937" />
+<img width="1917" height="967" alt="Screenshot 2026-12-18 160620" src="https://github.com/user-attachments/assets/4bec1320-5fd6-4e5a-bb3e-299a427b6cc0" />
+<img width="1912" height="481" alt="Screenshot 2026-12-18 161113" src="https://github.com/user-attachments/assets/55eadfef-2968-4bdd-9b6f-bf2448798e70" />
