@@ -1,0 +1,16 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+*.tgz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / Editor
+.DS_Store
+.vscode/
